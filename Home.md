@@ -1,12 +1,1 @@
-# Default Database setting
-### Ownership: @torisdream
-## If you want change setting for specific table, please notify reason to members.
-
- - DB: Mysql (current version 5.5.50) -> Will be change MariaDB
-
- - Encode: utf8mb4 (for supply special charset - ex. mobile emoji)
- - Table collation: utf8mb4-general-ci
- - Engine: InnoDB (for row-locking)
-
-
-***
+Welcome ! 
