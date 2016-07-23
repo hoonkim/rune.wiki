@@ -1,1 +1,0 @@
- - Sentinel: manager server for each vm(openstack nodes)
