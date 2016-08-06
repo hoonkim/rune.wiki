@@ -4,4 +4,7 @@
 
  - Sentinel: manager server for each vm(openstack nodes)
 
- - Juggler : information deliverer to manage instances and lambda call
+ - Juggler : Information deliverer to manage instances and lambda call
+
+ - Lambda
+ - 
