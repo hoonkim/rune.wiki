@@ -7,4 +7,5 @@
  - Juggler : Information deliverer to manage instances and lambda call
 
  - Lambda
- - 
+
+ - Client : Who develops with our Rune.
