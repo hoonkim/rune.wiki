@@ -3,9 +3,9 @@
 
 #Juggler side
 
-*Request
+* Request
  > function : function object{ uFid, functionPath, revisionSequence, validationRequired} 
-*Response
+* Response
  > function elapsed time : functionElapsedTime object { uFid, revisionSequence, time }
  > instance resource state : resource state object { , , , .. }
 
