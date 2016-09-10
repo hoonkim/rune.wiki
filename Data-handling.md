@@ -1,7 +1,7 @@
-#User side
+## User side
 
 
-#Juggler side
+## Juggler side
 
 * Request
  > function call : function object{ uFid, functionPath, revisionSequence, validationRequired} 
@@ -11,4 +11,4 @@
  > instance resource state : resource state object { , , , .. }
 
  
-#Sentinel side
+## Sentinel side
