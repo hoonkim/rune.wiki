@@ -1,5 +1,12 @@
 ## User side
+* Request
+ > user : user id
+ > project : project id
+ > parameter : param
 
+* Response
+ > return : return value
+ > 
 
 ## Juggler side
 
@@ -15,3 +22,8 @@
 
  
 ## Sentinel side
+
+* Request
+ > resolver : instance id
+
+* Response
