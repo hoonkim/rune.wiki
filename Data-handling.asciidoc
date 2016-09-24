@@ -23,7 +23,7 @@
 * Request
  ** Function call is composed of user, project, function, params
  *** [To Wisp] function_call : { "user" : "kim", "project" : "rune", "function" : functionOjbect, "params" : [ "seoul", "kr", "nano" ], "validate" : true }
- *** [To Wisp] function : function object{ "uFid" : uid, "function_path" : path, "timestamp" : timestamp, "validation_required" : T/F}
+ *** [To Wisp] function object : { "uFid" : uid, "function_path" : path, "timestamp" : timestamp, "validation_required" : T/F}
  
  ** ACK
  *** [To Sentinel] 
