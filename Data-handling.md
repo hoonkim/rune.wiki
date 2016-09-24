@@ -1,4 +1,4 @@
-## User side
+## User
 * Request
  > user : user id
  > project : project id
@@ -7,24 +7,27 @@
 * Response
  > return : return value
 
-## Juggler side
+## Wisp
+
+
+## Juggler
 
 * Request
- > function call is composed of user, project, function, params
- * function_call : { "user" : "kim", "project" : "rune", "function" : functionOjbect, "params" : [ "seoul", "kr", "nano" ] }
- * function : function object{ "uFid" : uid, "function_path" : path, "timestamp" : timestamp, "validation_required" : T/F} 
+ > 1. function call is composed of user, project, function, params
+ > * [To Wisp] function_call : { "user" : "kim", "project" : "rune", "function" : functionOjbect, "params" : [ "seoul", "kr", "nano" ] }
+ > * [To Wisp] function : function object{ "uFid" : uid, "function_path" : path, "timestamp" : timestamp, "validation_required" : T/F} 
 
 * Response
  > * [To Sentinel] function elapsed time : functionElapsedTime object { uFid, revisionSequence, time }
  > * [To Sentinel] instance resource state : resource state object { , , , .. }
 
  
-## Sentinel side
+## Sentinel
 
 * Request
  * resolver : instance id
 
 * Response
- > * The function result contains resource state of instances and function result which the sentinel called 
- >  * [From Wisp] functionResult : {"result" : "result of API", "instance_state" : system_state , "execution_time": "10.0"}
- >  * [From Wisp] system_state : You could see data it contains of  [#8](https://github.com/hoonkim/rune/issues/8)
+ > 1. The function result contains resource state of instances and function result which the sentinel called  
+ > * [From Wisp] functionResult : {"result" : "result of API", "instance_state" : system_state , "execution_time": "10.0"} 
+ > * [From Wisp] system_state : You could see data it contains of  [#8](https://github.com/hoonkim/rune/issues/8)
