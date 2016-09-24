@@ -26,4 +26,4 @@
 * Request
  > resolver : instance id
 
-* Response
+* Function Result
