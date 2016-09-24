@@ -27,6 +27,6 @@
  > resolver : instance id
 
 * Function Result
- > The function result contains resource state of instances and function result which the sentinel called 
- > functionResult : {"result" : "result of API", "instance_state" : system_state , "execution_time": "10.0"}
- > system_state : You should see the issue  [#8](https://github.com/hoonkim/rune/issues/8)
+ * > The function result contains resource state of instances and function result which the sentinel called 
+*  > functionResult : {"result" : "result of API", "instance_state" : system_state , "execution_time": "10.0"}
+*  > system_state : You could see data it contains of  [#8](https://github.com/hoonkim/rune/issues/8)
