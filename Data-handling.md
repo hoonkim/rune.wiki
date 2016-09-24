@@ -27,3 +27,6 @@
  > resolver : instance id
 
 * Function Result
+ > The function result contains resource state of instances and function result which the sentinel called 
+ > functionResult : {"result" : "result of API", "instance_state" : system_state , "execution_time": "10.0"}
+ > system_state : You should see this issue  #8
