@@ -6,15 +6,13 @@
 
 * Response
  > return : return value
- > 
 
 ## Juggler side
 
 * Request
- > function call : user, project, function, params 
-
-   { "user" : "kim", "project" : "rune", "function" : functionOjbect, "params" : [ "seoul", "kr", "nano" ] }
- > function : function object{ "uFid" : uid, "function_path" : path, "timestamp" : timestamp, "validation_required" : T/F} 
+ > function call is composed of user, project, function, params
+ * function_call : { "user" : "kim", "project" : "rune", "function" : functionOjbect, "params" : [ "seoul", "kr", "nano" ] }
+ * function : function object{ "uFid" : uid, "function_path" : path, "timestamp" : timestamp, "validation_required" : T/F} 
 
 * Response
  * function elapsed time : functionElapsedTime object { uFid, revisionSequence, time }
