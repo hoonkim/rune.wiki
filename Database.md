@@ -16,8 +16,8 @@
 
 ***
 ## request path: /getUser << not use this
-function name: __getUser
-argument: json format 
+function name: __getUser  
+argument: json format   
     
     email: user email
     password: user password
@@ -26,94 +26,94 @@ argument: json format
 
 ***
 ## request path: /getAuth  << use this
-function name: __loginProc
-argument: json format
+function name: __loginProc  
+argument: json format  
 
     email: user email
     password: user password(plain text)
     
-pass return value: user object
-fail return value: None
+pass return value: user object  
+fail return value: None  
 ***
 
 ***
 ## request path: /getProject
-function name: __getProject
-argument: json format 
+function name: __getProject  
+argument: json format   
 
     "cond": condition json array
 ***
 
 ***
 ## request path: /getProjectList
-function name: __getProjectList
-argument: json format 
+function name: __getProjectList  
+argument: json format   
 
     "user_id" : user id(index)
     
-pass return value: project list for target user
-fail return value: None
+pass return value: project list for target user  
+fail return value: None  
 ***
 
 ***
 ## request path: /addProject
-function name: __addProject
-argument: json format 
+function name: __addProject  
+argument: json format   
 
     "user_id" : user id(index)
     "project_name": project name
     
-pass return value: last_insert_id (project index)
-fail return value: None
+pass return value: last_insert_id (project index)  
+fail return value: None  
 ***
 
 ***
 ## request path: /getFunction
-function name: __getFunction
-argument: json format 
+function name: __getFunction  
+argument: json format   
 
     code_id: code id(index)
 
-pass return value: function object
-fail return value: None
+pass return value: function object  
+fail return value: None  
 ***
 
 ***
 ## request path: /getFunctionList
-function name: __getFunctionList
-argument: json format 
+function name: __getFunctionList  
+argument: json format   
 
     project_id: project id(index)
 
-pass return value: function object list for target project
-fail return value: None
+pass return value: function object list for target project  
+fail return value: None  
 ***
 
 ***
 ## request path: /addFunction
-function name: __addFunction
-argument: json format 
+function name: __addFunction  
+argument: json format   
 
     project_id : project id(index)
     name: project_name
     code: code(real code, plain text)
 
-pass return value: last insert id
-fail return value: None
+pass return value: last insert id  
+fail return value: None  
 ***
 
 ***
 ## request path: /updateFunction
-function name: __setFunction
-argument: json format 
+function name: __setFunction  
+argument: json format   
 
     code_id: target code id(index)
     project_id : project id(index)
     name: project_name
     code: code(real code, plain text)
     
-pass return value: None
-fail return value: None   
+pass return value: None  
+fail return value: None     
 ***
 
 #Database specification
