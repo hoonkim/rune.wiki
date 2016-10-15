@@ -16,10 +16,10 @@
  - request path: /getUser << not use this
  - function name: __getUser
  - argument: json format 
-`
+
 - email: user email
 - password: user password
-` 
+
 
 
  - request path: /getAuth  << use this
