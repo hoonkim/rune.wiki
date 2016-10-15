@@ -17,8 +17,8 @@
  - function name: __getUser
  - argument: json format 
 `
-email: user email
-password: user password
+- email: user email
+- password: user password
 ` 
 
 
