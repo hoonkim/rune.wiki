@@ -11,7 +11,7 @@
 
 * Request
  ** Function Result
- *** [To Sentinel]
+ *** [To Sentinel] 
 
 
 
@@ -31,10 +31,11 @@
  *** [To Sentinel] 
 
 * Response
- ** [To Sentinel] function elapsed time : functionElapsedTime object { uFid, revisionSequence, time }
- ** [To Sentinel] instance resource state : resource state object { , , , .. }
+ ** [To Sentinel] 
+------
+ "functionResult": result, "instanceState":str(instanceMonitor),"elapsedTime": strftime("%Y/%H/%M/%S",elapsedTime)
+------
 
- 
 ## Sentinel
 
 * Request
