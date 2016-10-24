@@ -95,8 +95,8 @@ function name: __addFunction
 argument: json format   
 
     project_id : project id(index)
-    name: project_name
-    code: code(real code, plain text)
+    code_name: code_name
+    code_area: code(real code, plain text)
 
 pass return value: last insert id  
 fail return value: None  
@@ -109,8 +109,8 @@ argument: json format
 
     code_id: target code id(index)
     project_id : project id(index)
-    name: project_name
-    code: code(real code, plain text)
+    code_name: code_name
+    code_area: code(real code, plain text)
     
 pass return value: None  
 fail return value: None     
