@@ -25,7 +25,7 @@
 
  Function call from Sentinel  
  * From Sentinel  
- `functionCallFromSentilen` :  { "user" : "kim", "project" : "rune", "function" : function_object, "params" : [ "seoul", "kr", "nano" ] } 
+ `functionCallFromSentinel` :  { "user" : "kim", "project" : "rune", "function" : function_object, "params" : [ "seoul", "kr", "nano" ] } 
  * From Sentinel  
  `function_object` : {"uFid" : did, "function_path" : path, "revision_seq" : seq, "validation_required" : T/F}  
  
