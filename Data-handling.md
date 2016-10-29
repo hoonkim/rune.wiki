@@ -21,7 +21,7 @@
  * To Wisp  
  `function_call` : { "user" : "kim", "project" : "rune", "function" : function_object, "params" : [ "seoul", "kr", "nano" ], "validate" : true }  
  * To Wisp  
- `function object` : { "function_path" : path, "timestamp" : timestamp, "validation_required" : true}  
+ `function object` : { "function_path" : path, "timestamp" : timestamp, "validation_required" : true/false}  
 
  Function call from Sentinel  
  * From Sentinel  
